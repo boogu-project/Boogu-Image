@@ -46,6 +46,7 @@ English | [中文](./README_CN.md)
 This repository provides checkpoints and inference code for **Boogu-Image-0.1**.
 
 ## 📣 News
+- **2026-12-15** 🔥 **VeRL-Omni now supports Boogu-Image-0.1 RL post-training!** Both `Boogu-Image-0.1-Base` (T2I) and `Boogu-Image-0.1-Edit` (TI2I) are supported with [FlowGRPO](https://github.com/verl-project/verl-omni/tree/main/examples/flowgrpo_trainer/boogu_image) and [DiffusionNFT](https://github.com/verl-project/verl-omni/tree/main/examples/diffusionnft_trainer/boogu_image) recipes powered by `vLLM-Omni` rollouts.
 - **2026-10-27** 🔥 **MDMR-Bench is released!** MDMR-Bench is a **Multi-Dimensional Benchmark for Multi-Reference Image Generation** and is accepted at NeurIPS 2026, Evaluations & Datasets Track. Check out our [paper](https://arxiv.org/html/2610.32459v1) and [code](https://github.com/LHRYANG/MDMR-Bench)!
 - **2026-07-23** 🔥 **NPU support is now available!** Check out the `npu` branch for initial NPU backend support and instructions. We welcome feedback and bug reports!
 - **2026-07-22** 🔥 **vLLM-Omni now supports Boogu-Image!** You can now run Boogu-Image models with the vLLM-Omni inference server. See the official recipe for details and setup: [vllm-project/vllm-omni Boogu-Image recipe](https://github.com/vllm-project/vllm-omni/blob/main/recipes/Boogu/Boogu-Image.md).
