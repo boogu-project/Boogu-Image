@@ -47,6 +47,7 @@
 本仓库提供 **Boogu-Image-0.1** 的模型权重和推理代码。
 
 ## 📣 最新动态
+- **2026-12-15** 🔥 **VeRL-Omni 现已支持 Boogu-Image-0.1 强化学习后训练！** `Boogu-Image-0.1-Base`（文生图）与 `Boogu-Image-0.1-Edit`（图像编辑）均已提供基于 `vLLM-Omni` rollout 的 [FlowGRPO](https://github.com/verl-project/verl-omni/tree/main/examples/flowgrpo_trainer/boogu_image) 与 [DiffusionNFT](https://github.com/verl-project/verl-omni/tree/main/examples/diffusionnft_trainer/boogu_image) 训练配方。
 - **2026-10-27** 🔥 **MDMR-Bench 正式发布！** MDMR-Bench 是一个面向**多参考图像生成的多维度评测基准**, 并且已经被NeurIPS 2026, Evaluations & Datasets Track接收。欢迎阅读我们的[论文](https://arxiv.org/html/2610.32459v1)并查看[代码](https://github.com/LHRYANG/MDMR-Bench)！
 - **2026-07-23** 🔥 **NPU 支持现已上线！** 访问 `npu` 分支以体验初步 NPU 后端支持与说明文档。欢迎大家反馈建议和 bug！
 - **2026-07-22** 🔥 **vLLM-Omni 现已支持 Boogu-Image！** 你现在可以使用 vLLM-Omni 推理服务器运行 Boogu-Image 模型。详细的配置与使用方法请参考官方操作指南：[vllm-project/vllm-omni Boogu-Image 使用文档](https://github.com/vllm-project/vllm-omni/blob/main/recipes/Boogu/Boogu-Image.md)。
